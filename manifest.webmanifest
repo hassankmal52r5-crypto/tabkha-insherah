@@ -1,0 +1,31 @@
+{
+ "name": "طبخة انشراح للنجاح",
+ "short_name": "طبخة انشراح للنجاح",
+ "description": "Offline study app for Semester 1 lectures with flashcards, quizzes, recall and a study plan.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#faf5ff",
+ "theme_color": "#7c3aed",
+ "icons": [
+  {
+   "src": "icon-192.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "maskable"
+  }
+ ]
+}
