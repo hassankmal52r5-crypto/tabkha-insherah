@@ -1,5 +1,5 @@
-const CACHE = "tabkha-v3";
-const ASSETS = ["./", "index.html", "manifest.webmanifest", "figs.js", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "favicon-32.png"];
+const CACHE = "tabkha-v4";
+const ASSETS = ["./", "index.html", "manifest.webmanifest", "figs.js", "icon-192.svg", "icon-512.svg", "icon-maskable-512.svg"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS.map(a=>new Request(a,{cache:"reload"})))).then(() => self.skipWaiting()));
 });
